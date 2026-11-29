@@ -65,8 +65,8 @@ ID</strong>.</td>
 <td>How the app is used: screens opened, buttons tapped, install source,
 crash reports.</td>
 <td>To fix problems and improve the app.</td>
-<td>Amplitude, AppsFlyer, Firebase Crashlytics, Microsoft Clarity (see
-sections 2 and 5).</td>
+<td>Firebase Analytics, Amplitude, AppsFlyer, Firebase Crashlytics,
+Microsoft Clarity (see sections 2 and 5).</td>
 </tr>
 <tr>
 <td>Your journal of finds (one photo per find, names, notes, dates, test
@@ -96,8 +96,9 @@ is optional and stays with your journal (see section 4).</p>
 one photo you send for identification. We ask OpenRouter not to allow
 providers to collect or train on this data.</li>
 <li><strong>Google Firebase</strong> (Cloud Functions, Authentication,
-Firestore, App Check, Remote Config): runs our server and stores the
-anonymous ID, limits and subscription status.</li>
+Firestore, App Check, Remote Config, Analytics): runs our server and
+stores the anonymous ID, limits and subscription status. Firebase
+Analytics receives events about how the app is used.</li>
 <li><strong>Firebase Crashlytics</strong>: crash reports and technical
 device data.</li>
 <li><strong>Apple StoreKit</strong>: purchases and subscriptions. Apple
